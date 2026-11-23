@@ -1,6 +1,6 @@
 # Larry James Henry
 
-> Azure platform engineering, governance and DevOps for platform and cloud leads at banks and insurers, by Larry James Henry.
+> Real Azure incidents taken apart blamelessly, with the code and the guardrails. Platform engineering and DevOps for regulated industries, by Larry James Henry.
 
 Last updated: 2026-10-30
 
